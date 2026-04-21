@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Collections | THE CANVAS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@300;400;600;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#0b513d",
+                    "outline-variant": "#bfc9c3",
+                    "inverse-on-surface": "#f0f0f3",
+                    "on-secondary-fixed-variant": "#354b42",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed": "#380d08",
+                    "on-secondary-container": "#50685d",
+                    "on-tertiary-container": "#ea9e93",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#80bea6",
+                    "outline": "#707974",
+                    "surface-tint": "#2b6954",
+                    "surface-container-low": "#f3f3f6",
+                    "on-error-container": "#93000a",
+                    "tertiary-container": "#6b342d",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#f9f9fc",
+                    "on-error": "#ffffff",
+                    "secondary": "#4c6359",
+                    "tertiary-fixed-dim": "#ffb4a9",
+                    "secondary-fixed-dim": "#b3ccc0",
+                    "tertiary": "#4f1f19",
+                    "inverse-primary": "#95d3ba",
+                    "surface-container": "#eeeef0",
+                    "secondary-fixed": "#cfe8dc",
+                    "primary-container": "#064e3b",
+                    "surface-variant": "#e2e2e5",
+                    "primary-fixed-dim": "#95d3ba",
+                    "on-primary": "#ffffff",
+                    "surface": "#f9f9fc",
+                    "surface-container-high": "#e8e8ea",
+                    "primary": "#003527",
+                    "on-tertiary-fixed-variant": "#6e372f",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed": "#002117",
+                    "tertiary-fixed": "#ffdad5",
+                    "on-surface-variant": "#404944",
+                    "on-surface": "#1a1c1e",
+                    "primary-fixed": "#b0f0d6",
+                    "surface-dim": "#dadadc",
+                    "on-secondary-fixed": "#091f18",
+                    "secondary-container": "#cce6d9",
+                    "on-background": "#1a1c1e",
+                    "surface-container-highest": "#e2e2e5",
+                    "background": "#f9f9fc",
+                    "inverse-surface": "#2f3133"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #f9f9fc; }
+        .font-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl no-border bg-surface-container-low/50">
+<nav class="flex justify-between items-center px-12 py-6 w-full max-w-screen-2xl mx-auto">
+<div class="font-serif text-2xl font-bold tracking-widest text-emerald-900 dark:text-emerald-50">THE CANVAS</div>
+<div class="hidden md:flex space-x-8 font-serif text-display-sm tracking-tight">
+<a class="text-emerald-900 dark:text-emerald-50 border-b border-emerald-900/20 pb-1 hover:opacity-70 transition-opacity" href="#">Collections</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-800 transition-colors hover:opacity-70 transition-opacity" href="#">New Arrivals</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-800 transition-colors hover:opacity-70 transition-opacity" href="#">Editorials</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-800 transition-colors hover:opacity-70 transition-opacity" href="#">Archive</a>
+</div>
+<div class="flex items-center text-emerald-900 dark:text-emerald-50 space-x-4"><a class="text-xs font-bold uppercase tracking-widest text-emerald-900" href="login.html">Đăng nhập</a><a class="text-xs font-bold uppercase tracking-widest bg-emerald-900 text-white px-5 py-2 rounded-full" href="register.html">Đăng ký</a></div>
+</nav>
+</header>
+<div class="flex min-h-screen pt-32">
+<!-- SideNavBar / Filter Sidebar -->
+<aside class="hidden lg:flex flex-col p-8 space-y-8 h-full w-64 fixed left-0 border-r-0 bg-slate-50 dark:bg-slate-900 tonal-shift-bg">
+<div class="space-y-1">
+<h3 class="font-sans uppercase tracking-widest text-xs font-semibold text-emerald-900 dark:text-emerald-400">FILTER BY</h3>
+<p class="text-[10px] text-slate-400 uppercase tracking-tighter">Refine your selection</p>
+</div>
+<div class="space-y-6">
+<!-- Size Filter -->
+<div>
+<span class="font-sans uppercase tracking-widest text-[10px] font-bold text-slate-500 mb-3 block">Size</span>
+<div class="grid grid-cols-3 gap-2">
+<button class="p-2 text-[10px] border border-outline-variant/30 hover:border-primary transition-colors">XS</button>
+<button class="p-2 text-[10px] bg-primary text-on-primary font-bold">S</button>
+<button class="p-2 text-[10px] border border-outline-variant/30 hover:border-primary transition-colors">M</button>
+<button class="p-2 text-[10px] border border-outline-variant/30 hover:border-primary transition-colors">L</button>
+<button class="p-2 text-[10px] border border-outline-variant/30 hover:border-primary transition-colors">XL</button>
+</div>
+</div>
+<!-- Category Filters -->
+<nav class="space-y-4">
+<a class="flex items-center space-x-3 text-emerald-900 dark:text-emerald-400 font-bold font-sans uppercase tracking-widest text-xs hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-sm">checkroom</span>
+<span>Apparel</span>
+</a>
+<a class="flex items-center space-x-3 text-slate-400 dark:text-slate-500 font-sans uppercase tracking-widest text-xs hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-sm">wallet</span>
+<span>Accessories</span>
+</a>
+<a class="flex items-center space-x-3 text-slate-400 dark:text-slate-500 font-sans uppercase tracking-widest text-xs hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-sm">footprint</span>
+<span>Footwear</span>
+</a>
+<a class="flex items-center space-x-3 text-slate-400 dark:text-slate-500 font-sans uppercase tracking-widest text-xs hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-sm">diamond</span>
+<span>Jewelry</span>
+</a>
+<a class="flex items-center space-x-3 text-slate-400 dark:text-slate-500 font-sans uppercase tracking-widest text-xs hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-sm">category</span>
+<span>Objects</span>
+</a>
+</nav>
+<!-- Color Filter -->
+<div>
+<span class="font-sans uppercase tracking-widest text-[10px] font-bold text-slate-500 mb-3 block">Color</span>
+<div class="flex flex-wrap gap-2">
+<button class="w-5 h-5 rounded-full bg-emerald-900 ring-1 ring-offset-2 ring-emerald-900"></button>
+<button class="w-5 h-5 rounded-full bg-slate-200"></button>
+<button class="w-5 h-5 rounded-full bg-stone-500"></button>
+<button class="w-5 h-5 rounded-full bg-black"></button>
+</div>
+</div>
+</div>
+<div class="pt-8 mt-auto border-t border-outline-variant/10">
+<button class="text-emerald-900 dark:text-emerald-400 font-bold font-sans uppercase tracking-widest text-[10px] hover:opacity-70">Clear All</button>
+</div>
+<div class="pt-8 space-y-4">
+<a class="flex items-center space-x-3 text-slate-400 font-sans uppercase tracking-widest text-[10px] hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-sm">help</span>
+<span>Help</span>
+</a>
+<a class="flex items-center space-x-3 text-slate-400 font-sans uppercase tracking-widest text-[10px] hover:translate-x-1 transition-transform" href="#">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span>Store Locator</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="flex-1 lg:ml-64 px-8 md:px-12 pb-24">
+<!-- Breadcrumbs -->
+<nav aria-label="Breadcrumb" class="flex text-[10px] uppercase tracking-widest text-slate-400 mb-8">
+<ol class="flex items-center space-x-2">
+<li><a class="hover:text-emerald-900 transition-colors" href="#">Home</a></li>
+<li class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-[12px]">chevron_right</span>
+<a class="hover:text-emerald-900 transition-colors" href="#">Collections</a>
+</li>
+<li class="flex items-center space-x-2">
+<span class="material-symbols-outlined text-[12px]">chevron_right</span>
+<span class="text-emerald-900 font-bold">Apparel</span>
+</li>
+</ol>
+</nav>
+<!-- Header Section -->
+<section class="mb-16">
+<h1 class="font-serif text-5xl md:text-6xl text-emerald-900 mb-4 tracking-tight">The Apparel Edit</h1>
+<p class="max-w-xl text-on-surface-variant leading-relaxed font-light">A curated selection of archival pieces and modern silhouettes, emphasizing sustainable textiles and timeless craftsmanship.</p>
+</section>
+<!-- Product Grid (Asymmetric Editorial Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-12 gap-y-20">
+<!-- Product Card 1 -->
+<div class="group">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden mb-6">
+<img alt="Linen Trench" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="High-fashion editorial shot of a woman in a long beige linen trench coat standing against a minimalist concrete wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiAhuNOzxtX4zyQa9I2OvMz_g3aFUX7J_A3zy__90K4uhQj7boslwrL4llhrAmjpysIuyR5BvGmoDmuOh-POHUPyjdKw0P2BCAGTWBnlpV8TgfvG9rqy6dzH8qel5s_Sak22LAnlyrhqPfpAM99H-vwONsH3Ce6tIbWQ59Z2Bs5jYXtzX2XOZbeMvwxcsq2ewsAmfG0cBJqbiRedVAiWuQONGfHulEXS-hkEONwYVfcosIKJtCaKZwcrcrQl436TcpHWXrCf6DihU"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-serif text-xl text-on-surface mb-1">Sculpted Linen Trench</h3>
+<p class="text-xs uppercase tracking-widest text-slate-500 mb-2">Sustainable Hemp &amp; Flax</p>
+<div class="flex items-center space-x-1 text-primary">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs">star</span>
+<span class="text-[10px] text-slate-400 ml-1">(42)</span>
+</div>
+</div>
+<span class="font-sans font-semibold text-emerald-900">$420</span>
+</div>
+</div>
+<!-- Product Card 2 (Higher Offset for Asymmetry) -->
+<div class="group md:mt-12">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden mb-6">
+<img alt="Wool Blazer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="Close up of a premium charcoal grey wool blazer with fine texture detail on a minimalist wood hanger" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8wUmW_xdVzWr49rGc27I6aOpucvdluOoFFLqdTFS_-1JkzD4v-_6KLbIGCziYrS1Ezkx0X7ryXAeBDDJeIbVrGdyHBK3s7wqRBYfJpCBexCrIK_tJ7kiF5IIpluAFo9N-47U-EE4NGdI_Te2P1SG9wNVcz5dX3YmyLrGSXQ5M-aaTSAcbgKtRzhmLKPrVqKUXAjz6JxIZ0VGeffhd5uVFwmZ748BT5zgYWtkZIdd0txx61mX1zBhdiQXjT_U0y-m7i5TP92hWC2g"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-serif text-xl text-on-surface mb-1">Architectural Blazer</h3>
+<p class="text-xs uppercase tracking-widest text-slate-500 mb-2">Virgin Merino Wool</p>
+<div class="flex items-center space-x-1 text-primary">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-slate-400 ml-1">(18)</span>
+</div>
+</div>
+<span class="font-sans font-semibold text-emerald-900">$585</span>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="group">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden mb-6">
+<img alt="Silk Shirt" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="Elegant black silk button-down shirt flowing in a soft breeze with high contrast lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQXhxiiz9AloaCE9yG_kyLpjTKgHfOz0ocQczegp9ejCFkdWK38oWJtYEqwU92-Apu8hBeSk9WphkgItlvnSvU0iUGiMIRK7a2bYj_z3ZnMQ5WKxprY7hxFeKMHQPy96vebxnYsjK4gL2C50VMznHRiIvKcfQL4i9FbQ_XwcPTzZgWN67UTAoNy204SZHISW5Mm8iNa7QD7UbfEyqXQzBBX_N8XkUe4e4MF_nbRGq_dt7cYKWLC6M3ZThIZ3eJJtOi4MIKX0GC7bQ"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-serif text-xl text-on-surface mb-1">Fluid Silk Blouse</h3>
+<p class="text-xs uppercase tracking-widest text-slate-500 mb-2">Charmeuse Finish</p>
+<div class="flex items-center space-x-1 text-primary">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-slate-400 ml-1">(94)</span>
+</div>
+</div>
+<span class="font-sans font-semibold text-emerald-900">$295</span>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="group">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden mb-6">
+<img alt="Denim" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="Minimalist shot of raw indigo denim trousers folded neatly on a white marble surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiPrVLEgCbqb92eInzWgl9faUUDq_eGMcNXEiCQVgYKpqTvckMR178jbAotBbPvVKS0d8zzK8U3WHAIyBcdy-GzrSN20JmzCJ-vH1dQGotM-2VnPoilNoQ2XZ-PYqAohwxCOuBD6RQse5tXgNKjJf6MZYZqjDIJVZ_5uV8T59bLKWQsUdSr_-4Ru29mVPqCJ53nnBt_4xyhirroC-QK_7riece3AAbm2bOWjXtszCMtPAzMFFL9d1840PUba94ro892Paz9qoDxPE"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-serif text-xl text-on-surface mb-1">Raw Selvedge Denim</h3>
+<p class="text-xs uppercase tracking-widest text-slate-500 mb-2">Japanese Indigo</p>
+<div class="flex items-center space-x-1 text-primary">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs">star</span>
+<span class="text-[10px] text-slate-400 ml-1">(56)</span>
+</div>
+</div>
+<span class="font-sans font-semibold text-emerald-900">$210</span>
+</div>
+</div>
+<!-- Product Card 5 (Lowered for Asymmetry) -->
+<div class="group md:mt-24">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden mb-6">
+<img alt="Knitwear" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="Close up of ivory cable knit sweater made from heavy organic cotton with soft daylight shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYaJcK1zI9VAw5nLdVl3yhTXvFv1euoLE5VuvNWHJJHz-hAoAJhAh9e7f12IP2VUJiOv3--_PoTafD1lddgjsp0NOEDJQ8fSVxFLsy9sCRnC9mFJ1oWYQSuahh-9h8yTMKN6jf3yI8OspNQzECsOHy8AWaEyXNVpXZN77aTFr9CtVFRNTsRjVxlZqwOruHTMcZS6zKejxKDAliCAZfrjc3F2k_APIx5vOvqGeOKfRArUviasvDXVCgsUDHhSjtXAZXzWdRAqYf0QQ"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-serif text-xl text-on-surface mb-1">Heavy Gauge Knit</h3>
+<p class="text-xs uppercase tracking-widest text-slate-500 mb-2">Organic Cotton</p>
+<div class="flex items-center space-x-1 text-primary">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-[10px] text-slate-400 ml-1">(31)</span>
+</div>
+</div>
+<span class="font-sans font-semibold text-emerald-900">$340</span>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="group">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden mb-6">
+<img alt="Leather" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out" data-alt="Buttery soft black leather trousers draped over a mid-century chair in a sunlit studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuvAeIH-J8IMATUZpn1Tnae2pfP05mMi9mCOI75opI5elN01yWSZtPRMQerSsJ9cYGw5PPKzlFblGv4ON15rcQPn8q8tP9P8XrTl5qCGf_RBUQ07lQziKnFPsA9tAtmO76IqaOmtZuNVez3P_Eoljzq2KzdovdGeMB6EqYlsCElCB9tb_Sxpgi7TQ-5Gbi5xWjAOjxcHhp0MaZyIeX7vPhuxRjsWK_vPnu_pIxXY82FiSnSFGCyhySsmBSSu5xu2drFIjiywewY2Q"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-serif text-xl text-on-surface mb-1">Supple Leather Pant</h3>
+<p class="text-xs uppercase tracking-widest text-slate-500 mb-2">Responsibly Sourced</p>
+<div class="flex items-center space-x-1 text-primary">
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-xs">star</span>
+<span class="text-[10px] text-slate-400 ml-1">(12)</span>
+</div>
+</div>
+<span class="font-sans font-semibold text-emerald-900">$890</span>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-32 flex flex-col items-center space-y-6">
+<div class="flex items-center space-x-4">
+<button class="w-12 h-12 flex items-center justify-center text-slate-400 hover:text-emerald-900 transition-colors">
+<span class="material-symbols-outlined">west</span>
+</button>
+<div class="flex items-center space-x-2">
+<button class="w-10 h-10 flex items-center justify-center font-bold text-emerald-900 border-b-2 border-emerald-900">01</button>
+<button class="w-10 h-10 flex items-center justify-center text-slate-400 hover:text-emerald-900 transition-colors">02</button>
+<button class="w-10 h-10 flex items-center justify-center text-slate-400 hover:text-emerald-900 transition-colors">03</button>
+<span class="text-slate-300">...</span>
+<button class="w-10 h-10 flex items-center justify-center text-slate-400 hover:text-emerald-900 transition-colors">12</button>
+</div>
+<button class="w-12 h-12 flex items-center justify-center text-slate-400 hover:text-emerald-900 transition-colors">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+<p class="text-[10px] uppercase tracking-[0.2em] text-slate-400">Showing 1-12 of 144 items</p>
+</div>
+</main>
+</div>
+<!-- Footer -->
+<footer class="w-full mt-20 bg-slate-100 dark:bg-slate-950 tonal-shift-bg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-24 border-t-0 max-w-screen-2xl mx-auto">
+<div class="space-y-6">
+<div class="font-serif text-lg text-emerald-900">THE CANVAS</div>
+<p class="font-sans text-sm tracking-wide text-slate-500 max-w-xs leading-relaxed">
+                    An editorial space dedicated to the intersection of art, fashion, and intentional living.
+                </p>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-sans uppercase tracking-widest text-xs font-bold text-emerald-900">Support</h4>
+<a class="font-sans text-sm tracking-wide text-slate-500 hover:text-emerald-700 transition-colors opacity-80" href="#">Sustainability</a>
+<a class="font-sans text-sm tracking-wide text-slate-500 hover:text-emerald-700 transition-colors opacity-80" href="#">Shipping</a>
+<a class="font-sans text-sm tracking-wide text-slate-500 hover:text-emerald-700 transition-colors opacity-80" href="#">Careers</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h4 class="font-sans uppercase tracking-widest text-xs font-bold text-emerald-900">Legal</h4>
+<a class="font-sans text-sm tracking-wide text-slate-500 hover:text-emerald-700 transition-colors opacity-80" href="#">Terms</a>
+<a class="font-sans text-sm tracking-wide text-slate-500 hover:text-emerald-700 transition-colors opacity-80" href="#">Privacy</a>
+</div>
+<div class="flex flex-col space-y-6">
+<h4 class="font-sans uppercase tracking-widest text-xs font-bold text-emerald-900">Newsletter</h4>
+<div class="relative">
+<input class="w-full bg-transparent border-b border-outline-variant py-2 text-sm focus:outline-none focus:border-emerald-900 transition-colors placeholder:text-slate-300" placeholder="ENTER EMAIL" type="email"/>
+<button class="absolute right-0 bottom-2 text-emerald-900">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 border-t border-outline-variant/10 text-center">
+<p class="font-sans text-sm tracking-wide text-slate-400">© 2024 THE CURATED CANVAS. AN EDITORIAL SPACE.</p>
+</div>
+</footer>
+</body></html>
